@@ -30,7 +30,7 @@
 ### Main skills
 [![My Skills](https://skillicons.dev/icons?i=cpp,py,java,js,ts,nodejs,express,react,html,css,django,mongodb,postgres,redis,dynamodb,aws,azure,docker,kubernetes,vercel,nginx,git,github,gitlab,jenkins,jest,postman,swagger)](https://skillicons.dev)
 
-### Studying (AI/ML & Emerging Technologies)
+### Expanding Expertise
 [![Learning](https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,anaconda,kafka,rabbitmq,grafana,prometheus,selenium,vim,bash)](https://skillicons.dev)
 
 <!--
