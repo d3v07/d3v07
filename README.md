@@ -75,9 +75,12 @@ Check out my latest post 👇
      Oh, hello there, recruiters!
 -->
 
-### Employer?
-> [!IMPORTANT]  
-> <a href="./Dev Trivedi.pdf" download>Download my resume</a>
+### 📄 Resume
+<div align="left">
+    <a href="./Dev Trivedi.pdf" download>
+        <img src="https://img.shields.io/badge/Download_Resume-D9BED1?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Resume"/>
+    </a>
+</div>
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=D9BED1&height=120&section=footer" alt="footer"/>
 
